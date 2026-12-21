@@ -1,6 +1,7 @@
 
 
 
+
 pipeline {
     agent any
 
@@ -14,8 +15,8 @@ pipeline {
 
         stage('Build & Execute Script') {
             steps {
-                echo 'Running first.py...'
-                bat '"C:\\Users\\HP\\AppData\\Local\\Python\\bin\\python.exe" first.py'
+                echo 'Running app.py...'
+                bat '"C:\\Users\\HP\\AppData\\Local\\Python\\bin\\python.exe" app.py'
             }
         }
 
